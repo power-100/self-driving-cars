@@ -1,0 +1,14 @@
+1. To enter the virtual environment run 
+
+     .\modal_env\Scripts\Activate.ps1
+
+
+
+2. TO run the modal
+
+      python drive.py   
+
+(NOTE: make sure the simulator is running before hand) 
+
+
+
